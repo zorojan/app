@@ -69,3 +69,10 @@ Built with a custom **Glassmorphism** aesthetic using pure CSS variables (`src/i
 *   **Primary Color**: Sky Blue (`#0284c7`)
 *   **Secondary Color**: Teal (`#0f766e`)
 *   **Font**: Inter / Sans-serif for clean readability.
+
+---
+
+##  Development Support
+The prototype was developed and implemented with the support of the SDH.Global team  experts in DevOps, SaaS, and custom AI solutions.
+
+If you want to turn this idea into a full-fledged commercial product, we recommend contacting  [**SDH.Global**](https://sdh.global) for professional development and scaling assistance.
